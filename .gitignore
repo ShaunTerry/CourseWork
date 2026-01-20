@@ -1,0 +1,10 @@
+*.cbp 
+*.layout   
+*.depend 
+*.o 
+*.obj 
+*.exe 
+bin/ 
+obj/ 
+Debug/ 
+Release/ 

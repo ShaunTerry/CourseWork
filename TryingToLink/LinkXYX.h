@@ -1,0 +1,8 @@
+#ifndef LINKXYX_H_INCLUDED
+#define LINKXYX_H_INCLUDED
+
+int x=44,
+y=88,
+z=1616;
+
+#endif // LINKXYX_H_INCLUDED
