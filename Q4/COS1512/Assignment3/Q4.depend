@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1725632883 source:c:\users\shaun\workspaces\q4\cos1512\assignment3\main.cpp
+	<iostream>
+	<iomanip>
+	<string>
+

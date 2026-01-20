@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1725706738 source:c:\users\shaun\workspaces\seperatecompilation\employeeclass\employee.cpp
+	<iostream>
+	"employee.h"
+
+1725706738 c:\users\shaun\workspaces\seperatecompilation\employeeclass\employee.h
+	<iostream>
+	"employee.h"
+
+1725706738 source:c:\users\shaun\workspaces\seperatecompilation\employeeclass\main.cpp
+	<iostream>
+	"employee.h"
+

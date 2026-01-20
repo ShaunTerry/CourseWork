@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1725355543 source:c:\users\shaun\workspaces\tryingtolink\main.cpp
+	<iostream>
+	"LinkXYX.h"
+
+1725355560 c:\users\shaun\workspaces\tryingtolink\linkxyx.h
+

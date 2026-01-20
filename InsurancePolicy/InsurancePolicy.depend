@@ -1,0 +1,25 @@
+# depslib dependency file v1.0
+1726658227 source:c:\users\shaun\workspaces\insurancepolicy\main.cpp
+	<iostream>
+	<fstream>
+	"insurancepolicy.h"
+	"carinsurance.h"
+
+1726659709 source:c:\users\shaun\workspaces\insurancepolicy\insurancepolicy.cpp
+	<iostream>
+	<fstream>
+	"insurancepolicy.h"
+	"carinsurance.h"
+
+1726659085 c:\users\shaun\workspaces\insurancepolicy\insurancepolicy.h
+	<iostream>
+	<string>
+
+1726659060 source:c:\users\shaun\workspaces\insurancepolicy\carinsurance.cpp
+	<iostream>
+	"carinsurance.h"
+
+1726659060 c:\users\shaun\workspaces\insurancepolicy\carinsurance.h
+	<iostream>
+	"insurancepolicy.h"
+

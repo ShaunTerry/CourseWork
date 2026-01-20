@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1725721009 source:c:\users\shaun\workspaces\testing\main.cpp
+	<iostream>
+	<fstream>
+

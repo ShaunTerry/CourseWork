@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1725722384 source:c:\users\shaun\workspaces\phonecall\main.cpp
+	<iostream>
+	<fstream>
+	"phonecall.h"
+
+1725722384 c:\users\shaun\workspaces\phonecall\phonecall.h
+	<iostream>
+	<fstream>
+	"phonecall.h"
+
+1725722384 source:c:\users\shaun\workspaces\phonecall\phonecall.cpp
+	<iostream>
+	<fstream>
+	"phonecall.h"
+

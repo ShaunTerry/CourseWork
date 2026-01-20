@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1727095981 source:c:\users\shaun\workspaces\dictionary\dictionary.cpp
+	"dictionary.h"
+
+1727096412 c:\users\shaun\workspaces\dictionary\dictionary.h
+	<iostream>
+	<string>
+	<cstdlib>
+	"dictionary.h"
+	<vector>
+
+1727096214 source:c:\users\shaun\workspaces\dictionary\main.cpp
+	<iostream>
+	<string>
+	<cstdlib>
+	"dictionary.h"
+	<vector>
+

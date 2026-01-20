@@ -1,0 +1,26 @@
+# depslib dependency file v1.0
+1725896679 source:c:\users\shaun\workspaces\q7_student\main.cpp
+	<iostream>
+	<cstring>
+	"student.h"
+	"postgradstd.h"
+
+1725896435 source:c:\users\shaun\workspaces\q7_student\student.cpp
+	<iostream>
+	"student.h"
+	"postgradstd.h"
+
+1725896023 c:\users\shaun\workspaces\q7_student\student.h
+	"student.h"
+	<iostream>
+
+1725893919 c:\users\shaun\workspaces\q7_student\postgradstd.h
+	"postgradstd.h"
+	"student.h"
+	<iostream>
+
+1725896050 source:c:\users\shaun\workspaces\q7_student\postgradstd.cpp
+	"postgradstd.h"
+	"student.h"
+	<iostream>
+

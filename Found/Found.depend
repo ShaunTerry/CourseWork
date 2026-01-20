@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1726931977 source:c:\users\shaun\workspaces\found\main.cpp
+	<iostream>
+	<vector>
+

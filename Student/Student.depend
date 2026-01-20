@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1725794365 source:c:\users\shaun\workspaces\student\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	"students.h"
+
+1725794365 c:\users\shaun\workspaces\student\students.h
+	<iostream>
+	<fstream>
+	<string>
+	"students.h"
+
+1725794365 source:c:\users\shaun\workspaces\student\students.cpp
+	<iostream>
+	<fstream>
+	<string>
+	"students.h"
+

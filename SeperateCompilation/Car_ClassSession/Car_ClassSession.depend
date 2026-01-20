@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1725701837 source:c:\users\shaun\workspaces\seperatecompilation\car_classsession\car.cpp
+	<iostream>
+	"car.h"
+
+1725701837 c:\users\shaun\workspaces\seperatecompilation\car_classsession\car.h
+	<iostream>
+	"car.h"
+
+1725701843 source:c:\users\shaun\workspaces\seperatecompilation\car_classsession\main.cpp
+	<iostream>
+	"car.h"
+
